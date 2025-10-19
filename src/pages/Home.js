@@ -8,7 +8,7 @@ export default function Home() {
   return (
     <div className="bg-gray-100 min-h-screen">
       {/* Hero Section */}
-      <section className="bg-[url('assets\\hero.png')] bg-cover bg-center text-white h-[80vh] flex items-center justify-center">
+      <section className="bg-[url('assets/hero.png')] bg-cover bg-center text-white h-[80vh] flex items-center justify-center">
         <div className="bg-black/60 p-8 rounded text-center">
           <h1 className="text-5xl font-bold mb-4">BuildRight Constructions</h1>
           <p className="text-xl">Crafting spaces that inspire confidence and last generations.</p>
